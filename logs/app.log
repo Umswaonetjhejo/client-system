@@ -1,0 +1,28 @@
+[2026-03-22 14:39:00] [INFO] User logged in: admin
+[2026-03-22 14:40:23] [INFO] User logged out: admin
+[2026-03-22 14:41:47] [INFO] User logged in: user
+[2026-03-22 14:42:09] [INFO] User logged out: user
+[2026-03-22 14:43:12] [INFO] User logged in: admin
+[2026-03-22 14:46:10] [INFO] Client created - ID: 1, Name: Zakamakerwa Systems (Pty) Ltd, Code: ZAK001
+[2026-03-22 14:47:01] [INFO] Contact created - ID: 1, Name: Musa Skosana, Email: umswaonetjhejo@gmail.com
+[2026-03-22 14:50:24] [INFO] Contact created - ID: 2, Name: Jonathan Magalela, Email: magalelaj@gmail.com
+[2026-03-22 14:52:59] [INFO] Contact created - ID: 3, Name: Buhleni Mathibela, Email: mathibuhleni@webmail.co.za
+[2026-03-22 14:53:49] [INFO] Contact created - ID: 4, Name: Sophy Skosana, Email: sophys@gmail.com
+[2026-03-22 14:56:42] [INFO] Contact created - ID: 5, Name: Maduma Mpekwa, Email: mpekwa@yahoo.com
+[2026-03-22 14:57:18] [INFO] Client created - ID: 2, Name: Aphane Holding Pty Ltd, Code: APH001
+[2026-03-22 15:03:25] [INFO] Client created - ID: 3, Name: MI Labour Consuntant (Pty) Ltd, Code: MIL001
+[2026-03-22 15:03:56] [INFO] Contact created - ID: 6, Name: Ben Mthimunye, Email: benm@yahoo.com
+[2026-03-22 15:08:15] [INFO] User logged out: admin
+[2026-03-22 15:08:25] [INFO] User logged in: user
+[2026-03-22 15:08:55] [INFO] User logged out: user
+[2026-03-22 15:09:07] [INFO] User logged in: admin
+[2026-03-22 15:40:05] [INFO] Client created - ID: 4, Name: Smikie (Pty) Ltd, Code: SMI001
+[2026-03-22 15:41:14] [INFO] Contact created - ID: 7, Name: Tshepho Maduane, Email: maduanet@gmail.com
+[2026-03-22 16:07:10] [INFO] User logged out: admin
+[2026-03-22 16:07:43] [INFO] User logged in: admin
+[2026-03-22 16:57:45] [INFO] User logged out: admin
+[2026-03-22 16:58:00] [INFO] User logged in: admin
+[2026-03-22 20:36:14] [INFO] User logged out: admin
+[2026-03-22 20:53:55] [INFO] User logged in: admin
+[2026-03-22 20:54:38] [INFO] Client created - ID: 5, Name: Mokopu Supplies (Pty) Ltd, Code: MOK001
+[2026-03-22 20:55:33] [INFO] Contact created - ID: 8, Name: Xi Chong, Email: chongxi@webmail.com
